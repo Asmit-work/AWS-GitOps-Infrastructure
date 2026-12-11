@@ -57,5 +57,9 @@ jobs:
       - name: Terraform Init
         run: terraform init
 
+      - name: Import existing S3 bucket
+        run: |
+          terraform state show aws_s3_bucket.gitops_bucket || terraform import aws_s3_bucket.gitops_bucket project18-gitops-asmit-2026
+
       - name: Terraform Apply
         run: terraform apply -auto-approve
