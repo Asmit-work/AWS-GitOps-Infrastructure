@@ -1,4 +1,5 @@
 name: GitOps Infrastructure Deployment
+run-name: GitOps Infrastructure Deployment
 
 on:
   pull_request:
